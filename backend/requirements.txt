@@ -1,0 +1,9 @@
+uvicorn[standard]
+fastapi
+ultralytics
+torch
+torchvision
+opencv-python-headless
+deep-sort-realtime
+shapely
+numpy
